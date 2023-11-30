@@ -6,7 +6,7 @@ I focused on everything that felt I learned during the semester and the things t
 > check out the miro page :https://miro.com/app/board/uXjVNUKGnuE=/?share_link_id=550062115227
 # Meerdere ideeën 
 
-After visualizing the sprints and the things that I learned during them I did the following, Which is brainstorming a way to translate it to a Praatplaat.
+After visualizing the sprints and the things that I learned during them I brainstormed a way to translate my realizations to a Praatplaat.
  
 This is what I started with:
 
